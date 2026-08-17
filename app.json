@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Birthday Countdown",
+    "slug": "birthday-countdown",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#121214"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.yourname.birthdaycountdown"
+    }
+  }
+}
